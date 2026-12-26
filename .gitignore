@@ -1,0 +1,8 @@
+# CMake build trees
+build/
+build-*/
+cmake-build-*/
+compile_commands.json
+
+# Generated PIO headers
+*.pio.h

@@ -1,0 +1,5 @@
+.program pico_audio_pdm
+
+.wrap_target
+    out pins, 1
+.wrap
